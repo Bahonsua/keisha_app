@@ -61,12 +61,33 @@ flutter_icons:
 
 # The following section is specific to Flutter packages.
 flutter:
-
+  
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
-
+  assets:
+    - assets/fruits/apple.png
+    - assets/fruits/banana.png
+    - assets/fruits/orange.png
+    - assets/fruits/grapes.png
+    - assets/fruits/mango.png
+    - assets/fruits/strawberry.png
+    - assets/fruits/pineapple.png
+    - assets/fruits/watermelon.png
+    - assets/fruits/avocado.png
+    - assets/fruits/cherry.png
+    - assets/fruits/atis.png
+    - assets/fruits/durian.png
+    - assets/fruits/jackfruit.png
+    - assets/fruits/mangosteen.png
+    - assets/fruits/rambutan.png
+    - assets/fruits/sambag.png
+    - assets/fruits/santol.png
+    - assets/fruits/tambis.png
+    
+    - assets/images/background.png
+    - assets/images/app_logo.png
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
