@@ -166,6 +166,15 @@ class _AlphabetDashboardState extends State<AlphabetDashboard> {
                       ),
                     );
                   }
+                  // animals
+                  if (value == "Animals") {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const AnimalsDashboard(),
+                      ),
+                    );
+                  }
                 },
               ),
             ),
@@ -346,6 +355,88 @@ class FruitsDashboard extends StatelessWidget {
             );
           },
         ),
+      ),
+    );
+  }
+}
+
+//Animal dashboard
+class AnimalsDashboard extends StatelessWidget {
+  const AnimalsDashboard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    // Map of animals and their sounds
+    final List<Map<String, String>> animals = [
+      {"image": "assets/animals/bee.png", "sound": "assets/sounds/bee.mp3"},
+      {"image": "assets/animals/bird.png", "sound": "assets/sounds/bird.mp3"},
+      {"image": "assets/animals/cat.png", "sound": "assets/sounds/cat.mp3"},
+      {
+        "image": "assets/animals/chicken.png",
+        "sound": "assets/sounds/chicken.mp3",
+      },
+      {"image": "assets/animals/cow.png", "sound": "assets/sounds/cow.mp3"},
+      {"image": "assets/animals/deer.png", "sound": "assets/sounds/deer.mp3"},
+      {"image": "assets/animals/dog.png", "sound": "assets/sounds/dog.mp3"},
+      {"image": "assets/animals/duck.png", "sound": "assets/sounds/duck.mp3"},
+      {
+        "image": "assets/animals/elephant.png",
+        "sound": "assets/sounds/elephant.mp3",
+      },
+      {"image": "assets/animals/horse.png", "sound": "assets/sounds/horse.mp3"},
+      {"image": "assets/animals/jeraf.png", "sound": "assets/sounds/jeraf.mp3"},
+      {
+        "image": "assets/animals/monkey.png",
+        "sound": "assets/sounds/monkey.mp3",
+      },
+      {"image": "assets/animals/panda.png", "sound": "assets/sounds/panda.mp3"},
+      {
+        "image": "assets/animals/rabbit.png",
+        "sound": "assets/sounds/rabbit.mp3",
+      },
+      {"image": "assets/animals/sheep.png", "sound": "assets/sounds/sheep.mp3"},
+      {"image": "assets/animals/snake.png", "sound": "assets/sounds/snake.mp3"},
+      {"image": "assets/animals/tiger.png", "sound": "assets/sounds/tiger.mp3"},
+      {"image": "assets/animals/zebra.png", "sound": "assets/sounds/zebra.mp3"},
+    ];
+
+    //final player = AudioPlayer();
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Animals Dashboard"),
+        backgroundColor: Colors.brown,
+      ),
+      body: GridView.builder(
+        padding: const EdgeInsets.all(12),
+        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 3, // 3 animals per row
+          mainAxisSpacing: 12,
+          crossAxisSpacing: 12,
+        ),
+        itemCount: animals.length,
+        itemBuilder: (context, index) {
+          return GestureDetector(
+            onTap: () async {
+              //await player.play(AssetSource(
+              //  animals[index]["sound"]!.replaceFirst("assets/", ""),
+              //));
+            },
+            child: Card(
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+              elevation: 3,
+              child: Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Image.asset(
+                  animals[index]["image"]!,
+                  fit: BoxFit.contain,
+                ),
+              ),
+            ),
+          );
+        },
       ),
     );
   }

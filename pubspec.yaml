@@ -51,6 +51,7 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
   flutter_launcher_icons: ^0.13.1
+  audioplayers: ^6.0.0
 
 flutter_icons:
   android: true
@@ -88,6 +89,25 @@ flutter:
     
     - assets/images/background.png
     - assets/images/app_logo.png
+
+    - assets/animals/bee.png
+    - assets/animals/bird.png
+    - assets/animals/cat.png
+    - assets/animals/chicken.png
+    - assets/animals/cow.png
+    - assets/animals/deer.png
+    - assets/animals/dog.png
+    - assets/animals/duck.png
+    - assets/animals/elephant.png
+    - assets/animals/horse.png
+    - assets/animals/jeraf.png
+    - assets/animals/monkey.png
+    - assets/animals/panda.png
+    - assets/animals/rabbit.png
+    - assets/animals/sheep.png
+    - assets/animals/snake.png
+    - assets/animals/tiger.png
+    - assets/animals/zebra.png
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
