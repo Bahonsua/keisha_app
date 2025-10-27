@@ -51,8 +51,6 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
   flutter_launcher_icons: ^0.13.1
-  audioplayers: ^6.0.0
-
 flutter_icons:
   android: true
   ios: true
@@ -108,6 +106,44 @@ flutter:
     - assets/animals/snake.png
     - assets/animals/tiger.png
     - assets/animals/zebra.png
+    
+    - assets/sounds/bee.mp3
+    - assets/sounds/bird.mp3
+    - assets/sounds/cat.mp3
+    - assets/sounds/chicken.mp3
+    - assets/sounds/cow.mp3
+    - assets/sounds/deer.mp3
+    - assets/sounds/dog.mp3
+    - assets/sounds/duck.mp3
+    - assets/sounds/elephant.mp3
+    - assets/sounds/horse.mp3
+    - assets/sounds/jeraf.mp3
+    - assets/sounds/monkey.mp3
+    - assets/sounds/panda.mp3
+    - assets/sounds/rabbit.mp3
+    - assets/sounds/sheep.mp3
+    - assets/sounds/snake.mp3
+    - assets/sounds/tiger.mp3
+    - assets/sounds/zebra.mp3
+
+    - assets/flowers/daisy.jpg
+    - assets/flowers/anthorium.jpg
+    - assets/flowers/ginger_alpina.jpg
+    - assets/flowers/hibiscus.jpg
+    - assets/flowers/lily.jpg
+    - assets/flowers/plumeria.jpg
+    - assets/flowers/rose.jpg
+    - assets/flowers/sunflower.jpg
+    - assets/flowers/tiyala.jpg
+    - assets/flowers/tulip.jpg
+    - assets/flowers/plumeria_red.jpg
+    - assets/flowers/corpaciulucia.jpg
+    - assets/flowers/dhalia.jpg
+    - assets/flowers/vermelhas.jpg
+    - assets/flowers/selosiaflower.jpg
+    - assets/flowers/gumamela.jpg
+    - assets/flowers/sunplant.jpg
+    - assets/flowers/santan.jpg
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
